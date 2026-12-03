@@ -1,0 +1,30 @@
+HDFS RAW DATA PROFILE
+==================================================
+Total lines: 11175629
+
+RECORD CLASSIFICATION
+recognized_hdfs_structure: 11175629
+
+SEVERITY COUNTS
+INFO: 10812836
+WARN: 362793
+
+TOP 20 COMPONENTS
+dfs.FSNamesystem: 3700245
+dfs.DataNode$PacketResponder: 3413350
+dfs.DataNode$DataXceiver: 2518678
+dfs.FSDataset: 1407597
+dfs.DataBlockScanner: 120046
+dfs.DataNode: 7002
+dfs.DataNode$DataTransfer: 6946
+dfs.DataNode$BlockReceiver: 1718
+dfs.PendingReplicationBlocks$PendingReplicationMonitor: 47
+
+BLOCK REFERENCES PER RECORD
+1 references: 9773573
+2 references: 1402056
+
+Distinct components: 9
+First timestamp: 2008-11-09 20:35:18
+Last timestamp: 2008-11-11 11:16:28
+Out-of-order transitions: 0

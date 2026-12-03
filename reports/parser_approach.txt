@@ -1,0 +1,17 @@
+we use regex a simple genralised parser stucture 
+
+
+FAQ for myself:
+
+The key idea: unknown does not mean invalid.
+An unfamiliar message could be a perfectly legitimate log record.
+
+Format	based on raw inspection:
+
+HDFS-style	081109 203518 143 INFO dfs.DataNode: Received block...
+ISO timestamp	2026-12-03T10:30:00Z ERROR Storage: Disk unavailable
+Syslog	Dec 03 10:30:00 server01 kernel: ...
+JSON	{"level":"ERROR","service":"storage","message":"..."}
+Unstructured	Connection unexpectedly terminated
+
+since this parsing is not very feasbilbe and can cause data being redundant we can proceed in two approaches but i will go with rule based approach for now(other being "automate log template" where we will use Drain3)

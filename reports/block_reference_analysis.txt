@@ -1,0 +1,142 @@
+TWO BLOCK REFERENCE INVESTIGATION
+==================================================
+Total records with two references: 1402056
+Same block ID repeated: 1402056
+Different block IDs: 0
+
+EXAMPLES
+
+LINE 72694
+First ID: blk_-8213344449220111733
+Second ID: blk_-8213344449220111733
+081109 204524 19 INFO dfs.FSDataset: Deleting block blk_-8213344449220111733 file /mnt/hadoop/dfs/data/current/subdir39/blk_-8213344449220111733
+
+LINE 77701
+First ID: blk_-6899869435641005946
+Second ID: blk_-6899869435641005946
+081109 204600 19 INFO dfs.FSDataset: Deleting block blk_-6899869435641005946 file /mnt/hadoop/dfs/data/current/subdir12/blk_-6899869435641005946
+
+LINE 78181
+First ID: blk_-8191677345482862686
+Second ID: blk_-8191677345482862686
+081109 204603 19 INFO dfs.FSDataset: Deleting block blk_-8191677345482862686 file /mnt/hadoop/dfs/data/current/subdir43/blk_-8191677345482862686
+
+LINE 78332
+First ID: blk_-919439116365725304
+Second ID: blk_-919439116365725304
+081109 204604 19 INFO dfs.FSDataset: Deleting block blk_-919439116365725304 file /mnt/hadoop/dfs/data/current/subdir30/blk_-919439116365725304
+
+LINE 80929
+First ID: blk_3557914126063085372
+Second ID: blk_3557914126063085372
+081109 204623 19 INFO dfs.FSDataset: Deleting block blk_3557914126063085372 file /mnt/hadoop/dfs/data/current/subdir8/blk_3557914126063085372
+
+LINE 81104
+First ID: blk_3584224065406961324
+Second ID: blk_3584224065406961324
+081109 204624 19 INFO dfs.FSDataset: Deleting block blk_3584224065406961324 file /mnt/hadoop/dfs/data/current/subdir56/blk_3584224065406961324
+
+LINE 81404
+First ID: blk_349284099419601276
+Second ID: blk_349284099419601276
+081109 204626 19 INFO dfs.FSDataset: Deleting block blk_349284099419601276 file /mnt/hadoop/dfs/data/current/subdir39/blk_349284099419601276
+
+LINE 81405
+First ID: blk_-7057732666118938934
+Second ID: blk_-7057732666118938934
+081109 204626 19 INFO dfs.FSDataset: Deleting block blk_-7057732666118938934 file /mnt/hadoop/dfs/data/current/subdir49/blk_-7057732666118938934
+
+LINE 82280
+First ID: blk_-5410886886439711883
+Second ID: blk_-5410886886439711883
+081109 204631 19 INFO dfs.FSDataset: Deleting block blk_-5410886886439711883 file /mnt/hadoop/dfs/data/current/subdir31/blk_-5410886886439711883
+
+LINE 82281
+First ID: blk_-6739860488313725269
+Second ID: blk_-6739860488313725269
+081109 204631 19 INFO dfs.FSDataset: Deleting block blk_-6739860488313725269 file /mnt/hadoop/dfs/data/current/subdir22/blk_-6739860488313725269
+
+LINE 84515
+First ID: blk_-4304326910587241051
+Second ID: blk_-4304326910587241051
+081109 204645 18 INFO dfs.FSDataset: Deleting block blk_-4304326910587241051 file /mnt/hadoop/dfs/data/current/subdir49/blk_-4304326910587241051
+
+LINE 85570
+First ID: blk_-1597249921068575545
+Second ID: blk_-1597249921068575545
+081109 204652 19 INFO dfs.FSDataset: Deleting block blk_-1597249921068575545 file /mnt/hadoop/dfs/data/current/subdir1/blk_-1597249921068575545
+
+LINE 85571
+First ID: blk_-4304326910587241051
+Second ID: blk_-4304326910587241051
+081109 204652 19 INFO dfs.FSDataset: Deleting block blk_-4304326910587241051 file /mnt/hadoop/dfs/data/current/subdir44/blk_-4304326910587241051
+
+LINE 86457
+First ID: blk_216026994465296073
+Second ID: blk_216026994465296073
+081109 204658 19 INFO dfs.FSDataset: Deleting block blk_216026994465296073 file /mnt/hadoop/dfs/data/current/subdir63/blk_216026994465296073
+
+LINE 87567
+First ID: blk_5836709889176378774
+Second ID: blk_5836709889176378774
+081109 204704 18 INFO dfs.FSDataset: Deleting block blk_5836709889176378774 file /mnt/hadoop/dfs/data/current/subdir8/blk_5836709889176378774
+
+LINE 87568
+First ID: blk_5647191344005583177
+Second ID: blk_5647191344005583177
+081109 204704 19 INFO dfs.FSDataset: Deleting block blk_5647191344005583177 file /mnt/hadoop/dfs/data/current/subdir7/blk_5647191344005583177
+
+LINE 87711
+First ID: blk_-1552272238828007233
+Second ID: blk_-1552272238828007233
+081109 204705 19 INFO dfs.FSDataset: Deleting block blk_-1552272238828007233 file /mnt/hadoop/dfs/data/current/subdir0/blk_-1552272238828007233
+
+LINE 88540
+First ID: blk_-730360888507267446
+Second ID: blk_-730360888507267446
+081109 204712 19 INFO dfs.FSDataset: Deleting block blk_-730360888507267446 file /mnt/hadoop/dfs/data/current/subdir41/blk_-730360888507267446
+
+LINE 92696
+First ID: blk_3057845822257859655
+Second ID: blk_3057845822257859655
+081109 204740 19 INFO dfs.FSDataset: Deleting block blk_3057845822257859655 file /mnt/hadoop/dfs/data/current/subdir49/blk_3057845822257859655
+
+LINE 92818
+First ID: blk_7536693147882198965
+Second ID: blk_7536693147882198965
+081109 204741 19 INFO dfs.FSDataset: Deleting block blk_7536693147882198965 file /mnt/hadoop/dfs/data/current/subdir6/blk_7536693147882198965
+
+LINE 95657
+First ID: blk_-1946694783635652405
+Second ID: blk_-1946694783635652405
+081109 204803 19 INFO dfs.FSDataset: Deleting block blk_-1946694783635652405 file /mnt/hadoop/dfs/data/current/subdir0/blk_-1946694783635652405
+
+LINE 98368
+First ID: blk_2260576740749849268
+Second ID: blk_2260576740749849268
+081109 204822 19 INFO dfs.FSDataset: Deleting block blk_2260576740749849268 file /mnt/hadoop/dfs/data/current/subdir7/blk_2260576740749849268
+
+LINE 100268
+First ID: blk_-963887220294303910
+Second ID: blk_-963887220294303910
+081109 204839 19 INFO dfs.FSDataset: Deleting block blk_-963887220294303910 file /mnt/hadoop/dfs/data/current/subdir55/blk_-963887220294303910
+
+LINE 103165
+First ID: blk_1177055878155131978
+Second ID: blk_1177055878155131978
+081109 204900 19 INFO dfs.FSDataset: Deleting block blk_1177055878155131978 file /mnt/hadoop/dfs/data/current/subdir3/blk_1177055878155131978
+
+LINE 107418
+First ID: blk_-6978860414285661081
+Second ID: blk_-6978860414285661081
+081109 204934 19 INFO dfs.FSDataset: Deleting block blk_-6978860414285661081 file /mnt/hadoop/dfs/data/current/subdir22/blk_-6978860414285661081
+
+TWO-REFERENCE RECORDS BY COMPONENT
+dfs.FSDataset: 1402047
+dfs.DataNode$DataXceiver: 9
+
+TWO-REFERENCE MESSAGE PATTERNS
+Deleting block: 1402047
+writeBlock: 9
+
+Two-reference deletion records: 1402047

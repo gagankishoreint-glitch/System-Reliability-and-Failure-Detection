@@ -1,0 +1,461 @@
+HDFS EVENT DISCOVERY - COMPONENT SAMPLES
+============================================================
+
+============================================================
+COMPONENT: dfs.DataBlockScanner
+TOTAL RECORDS: 120046
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 1051167 | INFO
+Verification succeeded for blk_-2324190915278660571
+
+LINE 1913310 | INFO
+Verification succeeded for blk_3278219624713601862
+
+LINE 1592832 | INFO
+Verification succeeded for blk_-5660178993687586481
+
+LINE 3388990 | INFO
+Verification succeeded for blk_-6571179107291095968
+
+LINE 3536860 | INFO
+Verification succeeded for blk_-9029398200855751734
+
+LINE 1775730 | INFO
+Verification succeeded for blk_-6629671493281229379
+
+LINE 1602003 | INFO
+Verification succeeded for blk_5525871150155528826
+
+LINE 1933970 | INFO
+Verification succeeded for blk_-5060449112700787289
+
+LINE 524957 | INFO
+Verification succeeded for blk_1475959946638311826
+
+LINE 1591505 | INFO
+Verification succeeded for blk_-6355996703463363891
+
+LINE 4089843 | INFO
+Verification succeeded for blk_6452468983046062838
+
+LINE 4096030 | INFO
+Verification succeeded for blk_6737750707390458711
+
+LINE 1371389 | INFO
+Verification succeeded for blk_7829282357073727191
+
+LINE 3802541 | INFO
+Verification succeeded for blk_3841780109886931335
+
+LINE 7055181 | INFO
+Verification succeeded for blk_-6377621912075481218
+
+============================================================
+COMPONENT: dfs.DataNode
+TOTAL RECORDS: 7002
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 5403564 | INFO
+10.251.39.179:50010 Starting thread to transfer block blk_2695634490352246691 to 10.251.42.9:50010
+
+LINE 9419234 | INFO
+10.251.193.224:50010 Starting thread to transfer block blk_-6050034919228189884 to 10.251.75.228:50010
+
+LINE 5435655 | INFO
+10.251.203.4:50010 Starting thread to transfer block blk_-5140072410813878235 to 10.251.194.213:50010
+
+LINE 10124152 | INFO
+10.250.19.227:50010 Starting thread to transfer block blk_-2110577553752063084 to 10.251.106.50:50010
+
+LINE 5398553 | INFO
+10.251.66.3:50010 Starting thread to transfer block blk_1469431927032838198 to 10.251.125.174:50010
+
+LINE 2630872 | INFO
+10.251.39.179:50010 Starting thread to transfer block blk_-7380901744009094490 to 10.251.42.191:50010
+
+LINE 4702818 | INFO
+10.250.7.146:50010 Starting thread to transfer block blk_6482352603916403152 to 10.251.127.191:50010
+
+LINE 5396500 | INFO
+10.251.122.38:50010 Starting thread to transfer block blk_4816752760217738411 to 10.251.126.255:50010
+
+LINE 8710834 | INFO
+10.251.39.179:50010 Starting thread to transfer block blk_-8794480559617682335 to 10.251.38.53:50010
+
+LINE 6100668 | INFO
+10.251.75.163:50010 Starting thread to transfer block blk_-8867701332810321872 to 10.251.43.192:50010
+
+LINE 4696747 | INFO
+10.251.122.65:50010 Starting thread to transfer block blk_5398983753290922793 to 10.251.42.16:50010
+
+LINE 4695570 | INFO
+10.251.35.1:50010 Starting thread to transfer block blk_-5499196780101620070 to 10.251.66.63:50010
+
+LINE 6263911 | INFO
+10.251.65.237:50010 Starting thread to transfer block blk_2570384419792785034 to 10.251.91.32:50010, 10.251.106.10:50010
+
+LINE 379240 | INFO
+10.250.19.227:50010 Starting thread to transfer block blk_4416950245481923656 to 10.251.66.192:50010
+
+LINE 4670499 | INFO
+10.251.39.192:50010 Starting thread to transfer block blk_5535707581263549954 to 10.251.194.213:50010
+
+============================================================
+COMPONENT: dfs.DataNode$BlockReceiver
+TOTAL RECORDS: 1718
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 8801137 | INFO
+Exception in receiveBlock for block blk_2832388045942608634 java.io.EOFException
+
+LINE 7738578 | INFO
+Receiving empty packet for block blk_-5018996758846842155
+
+LINE 248164 | INFO
+10.250.13.188:50010:Exception writing block blk_3858821904894294369 to mirror 10.251.39.160:50010
+
+LINE 9600131 | INFO
+Receiving empty packet for block blk_2450946616099234310
+
+LINE 8408663 | INFO
+Changing block file offset of block blk_-6059290274455367169 from 0 to 3342336 meta file offset to 26119
+
+LINE 10775084 | INFO
+Receiving empty packet for block blk_-9198733627264590867
+
+LINE 9795953 | INFO
+Receiving empty packet for block blk_9018444317477814910
+
+LINE 7882476 | INFO
+Receiving empty packet for block blk_-7545217553355661150
+
+LINE 9584131 | INFO
+Receiving empty packet for block blk_-9099079476027444205
+
+LINE 8712497 | INFO
+Changing block file offset of block blk_4208719212388950902 from 0 to 23920640 meta file offset to 186887
+
+LINE 10453436 | INFO
+Receiving empty packet for block blk_5986251476290928345
+
+LINE 10756279 | INFO
+Receiving empty packet for block blk_-9056652130584114718
+
+LINE 9103135 | INFO
+Receiving empty packet for block blk_-5933534293168955143
+
+LINE 5069523 | INFO
+Receiving empty packet for block blk_-3813484365075463003
+
+LINE 2640619 | INFO
+Receiving empty packet for block blk_-4741784958315545128
+
+============================================================
+COMPONENT: dfs.DataNode$DataTransfer
+TOTAL RECORDS: 6946
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 7575555 | INFO
+10.250.18.114:50010:Transmitted block blk_4304381326715634913 to /10.251.194.245:50010
+
+LINE 4701917 | INFO
+10.251.74.227:50010:Transmitted block blk_-8161422328642117939 to /10.251.126.227:50010
+
+LINE 4702791 | INFO
+10.250.6.223:50010:Transmitted block blk_-5845660514029419579 to /10.251.193.224:50010
+
+LINE 7576014 | INFO
+10.250.19.16:50010:Transmitted block blk_4135961393491233786 to /10.251.39.179:50010
+
+LINE 7572401 | INFO
+10.251.105.189:50010:Transmitted block blk_5421959119785087535 to /10.251.199.245:50010
+
+LINE 5979127 | INFO
+10.251.195.70:50010:Transmitted block blk_-4145674605155741075 to /10.251.109.209:50010
+
+LINE 8714001 | INFO
+10.251.107.98:50010:Transmitted block blk_-4162732311429753624 to /10.251.214.18:50010
+
+LINE 9427521 | INFO
+10.251.194.213:50010:Transmitted block blk_-3047643855338723090 to /10.251.214.67:50010
+
+LINE 9430970 | INFO
+10.251.110.8:50010:Transmitted block blk_6368513961002225767 to /10.251.39.64:50010
+
+LINE 4714138 | INFO
+10.251.107.242:50010:Transmitted block blk_-1404742191108412837 to /10.251.214.67:50010
+
+LINE 7776897 | INFO
+10.251.66.3:50010:Transmitted block blk_-8481257899757266883 to /10.251.215.70:50010
+
+LINE 9429739 | INFO
+10.250.6.191:50010:Transmitted block blk_1259878241454294920 to /10.251.91.84:50010
+
+LINE 9436717 | INFO
+10.251.30.85:50010:Transmitted block blk_216804462625318440 to /10.251.109.236:50010
+
+LINE 4702292 | INFO
+10.251.39.179:50010:Transmitted block blk_4313209704459823410 to /10.251.74.134:50010
+
+LINE 8713118 | INFO
+10.251.71.16:50010:Transmitted block blk_-6087083534651006725 to /10.251.75.79:50010
+
+============================================================
+COMPONENT: dfs.DataNode$DataXceiver
+TOTAL RECORDS: 2518678
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 1347612 | INFO
+Receiving block blk_-6123278205596133298 src: /10.251.215.50:39807 dest: /10.251.215.50:50010
+
+LINE 1779721 | INFO
+10.251.126.22:50010 Served block blk_263672244713119006 to /10.250.10.144
+
+LINE 10435102 | INFO
+Receiving block blk_-3093706512979437719 src: /10.251.39.179:39994 dest: /10.251.39.179:50010
+
+LINE 9680679 | INFO
+Receiving block blk_-8750866169057582544 src: /10.250.6.214:49808 dest: /10.250.6.214:50010
+
+LINE 5433640 | INFO
+Receiving block blk_9149105572289239792 src: /10.250.9.207:39478 dest: /10.250.9.207:50010
+
+LINE 2751738 | INFO
+Receiving block blk_-5363213609331400263 src: /10.250.13.240:51031 dest: /10.250.13.240:50010
+
+LINE 108371 | INFO
+Receiving block blk_7050716618979148221 src: /10.251.194.147:54406 dest: /10.251.194.147:50010
+
+LINE 1832693 | INFO
+10.250.10.144:50010 Served block blk_1049995209337329358 to /10.250.10.144
+
+LINE 1272126 | INFO
+Receiving block blk_15196725152233631 src: /10.251.199.245:36933 dest: /10.251.199.245:50010
+
+LINE 382769 | INFO
+Receiving block blk_-2873081800727425168 src: /10.251.203.179:46379 dest: /10.251.203.179:50010
+
+LINE 7584472 | INFO
+Receiving block blk_-5986044510790429347 src: /10.251.91.229:39388 dest: /10.251.91.229:50010
+
+LINE 3597360 | WARN
+10.251.65.203:50010:Got exception while serving blk_-2265894651783141309 to /10.251.111.80:
+
+LINE 6869821 | INFO
+Receiving block blk_8203153836427067842 src: /10.251.27.63:49529 dest: /10.251.27.63:50010
+
+LINE 9342058 | INFO
+Receiving block blk_7175995913190929025 src: /10.251.74.192:42608 dest: /10.251.74.192:50010
+
+LINE 9616524 | INFO
+Receiving block blk_-7936235556551431009 src: /10.251.107.19:47195 dest: /10.251.107.19:50010
+
+============================================================
+COMPONENT: dfs.DataNode$PacketResponder
+TOTAL RECORDS: 3413350
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 8196970 | INFO
+Received block blk_8647701928916674584 of size 67108864 from /10.251.42.9
+
+LINE 2700586 | INFO
+Received block blk_-242338280916745302 of size 67108864 from /10.251.126.22
+
+LINE 7817802 | INFO
+PacketResponder 1 for block blk_4977751456336576821 terminating
+
+LINE 4011714 | INFO
+PacketResponder 2 for block blk_1988260608805037222 terminating
+
+LINE 96253 | INFO
+PacketResponder 0 for block blk_7574530838355662111 terminating
+
+LINE 6996215 | INFO
+PacketResponder 0 for block blk_7531740543445446964 terminating
+
+LINE 6757677 | INFO
+PacketResponder 1 for block blk_-2288030530850929883 terminating
+
+LINE 1409548 | INFO
+PacketResponder 2 for block blk_-8825814812523836847 terminating
+
+LINE 1104118 | INFO
+Received block blk_397848436489409658 of size 67108864 from /10.251.90.81
+
+LINE 7806114 | INFO
+PacketResponder 1 for block blk_-612893478957293966 terminating
+
+LINE 9487076 | INFO
+Received block blk_-6676177089661240693 of size 67108864 from /10.251.39.192
+
+LINE 6548645 | INFO
+PacketResponder 0 for block blk_-2834052038413427935 terminating
+
+LINE 10891940 | INFO
+Received block blk_5479356296912512336 of size 67108864 from /10.251.122.38
+
+LINE 4957009 | INFO
+PacketResponder 2 for block blk_-6684991117598137990 terminating
+
+LINE 7506409 | INFO
+Received block blk_4191612917477080213 of size 67108864 from /10.251.75.228
+
+============================================================
+COMPONENT: dfs.FSDataset
+TOTAL RECORDS: 1407597
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 4566472 | INFO
+Deleting block blk_1101676506222774852 file /mnt/hadoop/dfs/data/current/subdir45/blk_1101676506222774852
+
+LINE 5316024 | INFO
+Deleting block blk_8199386184446919948 file /mnt/hadoop/dfs/data/current/blk_8199386184446919948
+
+LINE 9285970 | INFO
+Deleting block blk_-4462080932697964798 file /mnt/hadoop/dfs/data/current/subdir34/blk_-4462080932697964798
+
+LINE 2467900 | INFO
+Deleting block blk_5235281155927952873 file /mnt/hadoop/dfs/data/current/subdir55/blk_5235281155927952873
+
+LINE 2391722 | INFO
+Deleting block blk_-4738393264062546806 file /mnt/hadoop/dfs/data/current/subdir30/blk_-4738393264062546806
+
+LINE 10489675 | INFO
+Deleting block blk_7041247599060960027 file /mnt/hadoop/dfs/data/current/subdir21/blk_7041247599060960027
+
+LINE 11091113 | INFO
+Deleting block blk_-3566251066590735822 file /mnt/hadoop/dfs/data/current/subdir52/blk_-3566251066590735822
+
+LINE 4633039 | INFO
+Deleting block blk_6364782014787378793 file /mnt/hadoop/dfs/data/current/subdir28/blk_6364782014787378793
+
+LINE 6050658 | INFO
+Deleting block blk_8669922650652260002 file /mnt/hadoop/dfs/data/current/subdir10/blk_8669922650652260002
+
+LINE 8614416 | INFO
+Deleting block blk_7996756053830961526 file /mnt/hadoop/dfs/data/current/subdir55/blk_7996756053830961526
+
+LINE 2267185 | INFO
+Deleting block blk_-9061307877707672209 file /mnt/hadoop/dfs/data/current/subdir4/blk_-9061307877707672209
+
+LINE 11125874 | INFO
+Deleting block blk_-1230031816820589717 file /mnt/hadoop/dfs/data/current/subdir39/blk_-1230031816820589717
+
+LINE 2540908 | INFO
+Deleting block blk_8703172145986803277 file /mnt/hadoop/dfs/data/current/subdir30/blk_8703172145986803277
+
+LINE 9314120 | INFO
+Deleting block blk_5365125801107417900 file /mnt/hadoop/dfs/data/current/subdir59/blk_5365125801107417900
+
+LINE 2300989 | INFO
+Deleting block blk_-5407055815916914002 file /mnt/hadoop/dfs/data/current/blk_-5407055815916914002
+
+============================================================
+COMPONENT: dfs.FSNamesystem
+TOTAL RECORDS: 3700245
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 9068876 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.5.237:50010 is added to blk_-2884138135292022612 size 67108864
+
+LINE 3220387 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.71.193:50010 is added to blk_6411570831454326842 size 67108864
+
+LINE 1323884 | INFO
+BLOCK* NameSystem.allocateBlock: /user/root/randtxt/_temporary/_task_200811092030_0003_m_001106_0/part-01106. blk_-5043087160599252594
+
+LINE 8416333 | INFO
+BLOCK* NameSystem.delete: blk_-3098489579373073939 is added to invalidSet of 10.251.110.160:50010
+
+LINE 2154946 | INFO
+BLOCK* NameSystem.delete: blk_-8959179757646303036 is added to invalidSet of 10.251.214.225:50010
+
+LINE 8941780 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.71.146:50010 is added to blk_3770230745413588148 size 67108864
+
+LINE 7846880 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.107.227:50010 is added to blk_787505825172987247 size 67108864
+
+LINE 9842179 | INFO
+BLOCK* NameSystem.delete: blk_1115419940075209745 is added to invalidSet of 10.251.198.33:50010
+
+LINE 1177331 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.214.18:50010 is added to blk_6857812571716526521 size 67108864
+
+LINE 6532423 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.11.194:50010 is added to blk_-1782088624169947249 size 3536093
+
+LINE 7767639 | INFO
+BLOCK* NameSystem.allocateBlock: /user/root/rand5/_temporary/_task_200811101024_0011_m_001418_0/part-01418. blk_-7015620985206930000
+
+LINE 7187233 | INFO
+BLOCK* NameSystem.delete: blk_5090144400314114403 is added to invalidSet of 10.251.199.19:50010
+
+LINE 10943296 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.73.188:50010 is added to blk_-4643405590270252309 size 67108864
+
+LINE 5532318 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.38.214:50010 is added to blk_-5289577145170119353 size 67108864
+
+LINE 7710722 | INFO
+BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.194.245:50010 is added to blk_1671167874069909872 size 67108864
+
+============================================================
+COMPONENT: dfs.PendingReplicationBlocks$PendingReplicationMonitor
+TOTAL RECORDS: 47
+SAMPLED RECORDS: 15
+============================================================
+
+LINE 8869582 | WARN
+PendingReplicationMonitor timed out block blk_508142918386110029
+
+LINE 8789024 | WARN
+PendingReplicationMonitor timed out block blk_8855628190418004805
+
+LINE 8789012 | WARN
+PendingReplicationMonitor timed out block blk_-1671861573307071474
+
+LINE 10206681 | WARN
+PendingReplicationMonitor timed out block blk_6180515937140679205
+
+LINE 4777011 | WARN
+PendingReplicationMonitor timed out block blk_-6836377952319775628
+
+LINE 9500031 | WARN
+PendingReplicationMonitor timed out block blk_-3615472149084784033
+
+LINE 10206682 | WARN
+PendingReplicationMonitor timed out block blk_6821228329171782981
+
+LINE 9500034 | WARN
+PendingReplicationMonitor timed out block blk_6638764246480158119
+
+LINE 8789017 | WARN
+PendingReplicationMonitor timed out block blk_3451995367260809125
+
+LINE 5472901 | WARN
+PendingReplicationMonitor timed out block blk_3331834872146796071
+
+LINE 5472902 | WARN
+PendingReplicationMonitor timed out block blk_-3611012490557797714
+
+LINE 7645716 | WARN
+PendingReplicationMonitor timed out block blk_3387295944426573478
+
+LINE 5472904 | WARN
+PendingReplicationMonitor timed out block blk_70222719038595623
+
+LINE 8789025 | WARN
+PendingReplicationMonitor timed out block blk_896379480340635354
+
+LINE 7645717 | WARN
+PendingReplicationMonitor timed out block blk_3473221768000158666

@@ -1,0 +1,55 @@
+~ wc -l : 11175629 raw/HDFS.log (11.17 million lines)
+
+~ head -n 20 :
+
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+081109 203518 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_200811092030_0001/job.jar. blk_-1608999687919862906
+081109 203519 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.250.10.6:40524 dest: /10.250.10.6:50010
+081109 203519 145 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.250.14.224:42420 dest: /10.250.14.224:50010
+081109 203519 145 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_-1608999687919862906 terminating
+081109 203519 145 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-1608999687919862906 terminating
+081109 203519 145 INFO dfs.DataNode$PacketResponder: Received block blk_-1608999687919862906 of size 91178 from /10.250.10.6
+081109 203519 145 INFO dfs.DataNode$PacketResponder: Received block blk_-1608999687919862906 of size 91178 from /10.250.19.102
+081109 203519 147 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-1608999687919862906 terminating
+081109 203519 147 INFO dfs.DataNode$PacketResponder: Received block blk_-1608999687919862906 of size 91178 from /10.250.14.224
+081109 203519 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.10.6:50010 is added to blk_-1608999687919862906 size 91178
+081109 203519 30 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.111.209:50010 is added to blk_-1608999687919862906 size 91178
+081109 203519 31 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.14.224:50010 is added to blk_-1608999687919862906 size 91178
+081109 203520 142 INFO dfs.DataNode$DataXceiver: Receiving block blk_7503483334202473044 src: /10.251.215.16:55695 dest: /10.251.215.16:50010
+081109 203520 145 INFO dfs.DataNode$DataXceiver: Receiving block blk_7503483334202473044 src: /10.250.19.102:34232 dest: /10.250.19.102:50010
+081109 203520 26 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_200811092030_0001/job.split. blk_7503483334202473044
+081109 203521 143 INFO dfs.DataNode$DataXceiver: Received block blk_-1608999687919862906 src: /10.251.215.16:52002 dest: /10.251.215.16:50010 of size 91178
+081109 203521 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_-1608999687919862906 src: /10.251.215.16:52002 dest: /10.251.215.16:50010
+081109 203521 144 INFO dfs.DataNode$DataXceiver: Receiving block blk_7503483334202473044 src: /10.251.71.16:51590 dest: /10.251.71.16:50010
+081109 203521 145 INFO dfs.DataNode$DataXceiver: Receiving block blk_-3544583377289625738 src: /10.250.19.102:39325 dest: /10.250.19.102:50010
+
+~ tail -n 20 :
+
+081111 111406 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_5762610775718285257
+081111 111407 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_4591591851507869863
+081111 111418 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_286910850776994686
+081111 111418 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_4360068312643352423
+081111 111432 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-8474520080781982441
+081111 111446 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_8470099457805554833
+081111 111452 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_8371702611034571780
+081111 111504 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_7363278847350219104
+081111 111510 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-5398372262730206716
+081111 111511 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_5152004696403746687
+081111 111511 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_8805277874644703458
+081111 111521 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-7634719509739399605
+081111 111540 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-4670482886220579362
+081111 111546 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-4670546272518745200
+081111 111549 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_2666352386715736733
+081111 111557 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-6171368032583208892
+081111 111607 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_6195025276114316035
+081111 111613 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_-3339773404714332088
+081111 111615 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_1037231945509285002
+081111 111628 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_4258862871822415442
+
+~ file : raw/HDFS.log: ASCII text, with CRLF line terminators
+
+~ shasum -a 256 : 0783096174d7832c618337f9609e06e04abd86ddd7089b3c12b407e63bfebc52  raw/HDFS.log
+
+
+
+this would be helpful for making the general struture for the parser ( we wont use universally parser we would need to devise a layered parser)

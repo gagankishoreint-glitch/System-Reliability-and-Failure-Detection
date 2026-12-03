@@ -1,0 +1,53 @@
+
+# Raw HDFS dataset — keep locally, never commit
+data/raw/*
+!data/raw/README.md
+
+# Downloaded archives
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Generated / intermediate data
+data/intermediate/*
+data/processed/*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Raw datasets
+data/raw/*
+
+# Derived datasets
+data/intermediate/*
+data/processed/*
+data/preprocessed/*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
