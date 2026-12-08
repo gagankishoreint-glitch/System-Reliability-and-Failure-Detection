@@ -1,0 +1,155 @@
+ALLOCATEBLOCK NORMALIZATION COMPARISON
+===========================================================================
+Total occurrences:        575,061
+Raw structures:           575,061
+V1 structures:            34,271
+V2 structures:            140
+V3 structures:            69
+
+REDUCTION
+---------------------------------------------------------------------------
+V1 reduction:             540,790
+V2 additional reduction:  34,131
+V3 additional reduction:  71
+Total reduction:          574,992
+
+REMAINING V3 TEMPLATES
+===========================================================================
+
+1. BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_<JOB_ID>/job.jar. <BLOCK_ID>
+
+2. BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_<JOB_ID>/job.split. <BLOCK_ID>
+
+3. BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_<JOB_ID>/job.xml. <BLOCK_ID>
+
+4. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0005_conf.xml. <BLOCK_ID>
+
+5. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0005_root_grep-search. <BLOCK_ID>
+
+6. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0007_conf.xml. <BLOCK_ID>
+
+7. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0007_root_grep-search. <BLOCK_ID>
+
+8. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0009_conf.xml. <BLOCK_ID>
+
+9. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0009_root_grep-search. <BLOCK_ID>
+
+10. BLOCK* NameSystem.allocateBlock: /user/root/grep-temp-<TEMP_ID>/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+11. BLOCK* NameSystem.allocateBlock: /user/root/grepa0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0006_conf.xml. <BLOCK_ID>
+
+12. BLOCK* NameSystem.allocateBlock: /user/root/grepa0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0006_root_grep-sort. <BLOCK_ID>
+
+13. BLOCK* NameSystem.allocateBlock: /user/root/grepb0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0008_conf.xml. <BLOCK_ID>
+
+14. BLOCK* NameSystem.allocateBlock: /user/root/grepb0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0008_root_grep-sort. <BLOCK_ID>
+
+15. BLOCK* NameSystem.allocateBlock: /user/root/rand/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0001_conf.xml. <BLOCK_ID>
+
+16. BLOCK* NameSystem.allocateBlock: /user/root/rand/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0001_root_random-writer. <BLOCK_ID>
+
+17. BLOCK* NameSystem.allocateBlock: /user/root/rand/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0001_conf.xml. <BLOCK_ID>
+
+18. BLOCK* NameSystem.allocateBlock: /user/root/rand/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0001_root_random-writer. <BLOCK_ID>
+
+19. BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+20. BLOCK* NameSystem.allocateBlock: /user/root/rand3/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0005_conf.xml. <BLOCK_ID>
+
+21. BLOCK* NameSystem.allocateBlock: /user/root/rand3/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0005_root_random-writer. <BLOCK_ID>
+
+22. BLOCK* NameSystem.allocateBlock: /user/root/rand3/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+23. BLOCK* NameSystem.allocateBlock: /user/root/rand4/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0009_conf.xml. <BLOCK_ID>
+
+24. BLOCK* NameSystem.allocateBlock: /user/root/rand4/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0009_root_random-writer. <BLOCK_ID>
+
+25. BLOCK* NameSystem.allocateBlock: /user/root/rand4/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+26. BLOCK* NameSystem.allocateBlock: /user/root/rand5/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0011_conf.xml. <BLOCK_ID>
+
+27. BLOCK* NameSystem.allocateBlock: /user/root/rand5/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0011_root_random-writer. <BLOCK_ID>
+
+28. BLOCK* NameSystem.allocateBlock: /user/root/rand5/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+29. BLOCK* NameSystem.allocateBlock: /user/root/rand6/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0013_conf.xml. <BLOCK_ID>
+
+30. BLOCK* NameSystem.allocateBlock: /user/root/rand6/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0013_root_random-writer. <BLOCK_ID>
+
+31. BLOCK* NameSystem.allocateBlock: /user/root/rand6/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+32. BLOCK* NameSystem.allocateBlock: /user/root/rand7/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0014_conf.xml. <BLOCK_ID>
+
+33. BLOCK* NameSystem.allocateBlock: /user/root/rand7/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0014_root_random-writer. <BLOCK_ID>
+
+34. BLOCK* NameSystem.allocateBlock: /user/root/rand7/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+35. BLOCK* NameSystem.allocateBlock: /user/root/rand8/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0015_conf.xml. <BLOCK_ID>
+
+36. BLOCK* NameSystem.allocateBlock: /user/root/rand8/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0015_root_random-writer. <BLOCK_ID>
+
+37. BLOCK* NameSystem.allocateBlock: /user/root/rand8/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+38. BLOCK* NameSystem.allocateBlock: /user/root/randtxt/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0003_conf.xml. <BLOCK_ID>
+
+39. BLOCK* NameSystem.allocateBlock: /user/root/randtxt/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0003_root_random-text-writer. <BLOCK_ID>
+
+40. BLOCK* NameSystem.allocateBlock: /user/root/randtxt/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+41. BLOCK* NameSystem.allocateBlock: /user/root/randtxt2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0002_conf.xml. <BLOCK_ID>
+
+42. BLOCK* NameSystem.allocateBlock: /user/root/randtxt2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0002_root_random-text-writer. <BLOCK_ID>
+
+43. BLOCK* NameSystem.allocateBlock: /user/root/randtxt2/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+44. BLOCK* NameSystem.allocateBlock: /user/root/randtxt3/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0007_conf.xml. <BLOCK_ID>
+
+45. BLOCK* NameSystem.allocateBlock: /user/root/randtxt3/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0007_root_random-text-writer. <BLOCK_ID>
+
+46. BLOCK* NameSystem.allocateBlock: /user/root/randtxt3/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+47. BLOCK* NameSystem.allocateBlock: /user/root/randtxt4/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0010_conf.xml. <BLOCK_ID>
+
+48. BLOCK* NameSystem.allocateBlock: /user/root/randtxt4/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0010_root_random-text-writer. <BLOCK_ID>
+
+49. BLOCK* NameSystem.allocateBlock: /user/root/randtxt4/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+50. BLOCK* NameSystem.allocateBlock: /user/root/randtxt5/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0012_conf.xml. <BLOCK_ID>
+
+51. BLOCK* NameSystem.allocateBlock: /user/root/randtxt5/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0012_root_random-text-writer. <BLOCK_ID>
+
+52. BLOCK* NameSystem.allocateBlock: /user/root/randtxt5/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+53. BLOCK* NameSystem.allocateBlock: /user/root/randtxt9/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0016_conf.xml. <BLOCK_ID>
+
+54. BLOCK* NameSystem.allocateBlock: /user/root/randtxt9/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0016_root_random-writer. <BLOCK_ID>
+
+55. BLOCK* NameSystem.allocateBlock: /user/root/randtxt9/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+56. BLOCK* NameSystem.allocateBlock: /user/root/sortrand/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0002_conf.xml. <BLOCK_ID>
+
+57. BLOCK* NameSystem.allocateBlock: /user/root/sortrand/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0002_root_sorter. <BLOCK_ID>
+
+58. BLOCK* NameSystem.allocateBlock: /user/root/sortrand/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+59. BLOCK* NameSystem.allocateBlock: /user/root/sortrand2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0003_conf.xml. <BLOCK_ID>
+
+60. BLOCK* NameSystem.allocateBlock: /user/root/sortrand2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0003_root_sorter. <BLOCK_ID>
+
+61. BLOCK* NameSystem.allocateBlock: /user/root/sortrand2/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+62. BLOCK* NameSystem.allocateBlock: /user/root/wcnt0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0004_conf.xml. <BLOCK_ID>
+
+63. BLOCK* NameSystem.allocateBlock: /user/root/wcnt0/_logs/history/ip-10-250-19-102.ec2.internal_1226291400491_job_200811092030_0004_root_wordcount. <BLOCK_ID>
+
+64. BLOCK* NameSystem.allocateBlock: /user/root/wcnt0/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+65. BLOCK* NameSystem.allocateBlock: /user/root/wcnt1/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0004_conf.xml. <BLOCK_ID>
+
+66. BLOCK* NameSystem.allocateBlock: /user/root/wcnt1/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0004_root_wordcount. <BLOCK_ID>
+
+67. BLOCK* NameSystem.allocateBlock: /user/root/wcnt1/_temporary/<TASK_ID>/part-<PART_NUMBER>. <BLOCK_ID>
+
+68. BLOCK* NameSystem.allocateBlock: /user/root/wcnt2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0008_conf.xml. <BLOCK_ID>
+
+69. BLOCK* NameSystem.allocateBlock: /user/root/wcnt2/_logs/history/ip-10-250-19-102.ec2.internal_1226341485991_job_200811101024_0008_root_wordcount. <BLOCK_ID>

@@ -1,0 +1,99 @@
+ALLOCATION-ONLY EXCEPTION INVESTIGATION
+======================================================================
+Total records: 19,116
+Blocks with writeBlock exceptions: 3,257
+Blocks without writeBlock exceptions: 2,950
+
+EXCEPTION TYPE DISTRIBUTION
+======================================================================
+java.io.IOException                                3,251
+java.net.SocketTimeoutException                       23
+java.io.EOFException                                  22
+java.net.NoRouteToHostException                        1
+
+MOST FREQUENT EXACT EXCEPTION MESSAGES
+======================================================================
+
+Occurrences: 2
+writeBlock blk_5678483308337211471 received exception java.io.EOFException
+
+Occurrences: 2
+writeBlock blk_9099447004863711723 received exception java.io.EOFException
+
+Occurrences: 2
+writeBlock blk_6495484866542253279 received exception java.io.EOFException
+
+Occurrences: 2
+writeBlock blk_2340185406486801429 received exception java.io.EOFException
+
+Occurrences: 2
+writeBlock blk_-5051155910414339630 received exception java.io.EOFException
+
+Occurrences: 2
+writeBlock blk_6927779584286861697 received exception java.io.EOFException
+
+Occurrences: 1
+writeBlock blk_-3102267849859399193 received exception java.net.SocketTimeoutException
+
+Occurrences: 1
+writeBlock blk_7648436334209344608 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-5447417104355795463 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-3048100091565287612 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_8591542202077771197 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-8188730556182299562 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-4584260656075541553 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-4000271277927010782 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-8599731671847920909 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_4971154345890344 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_1324709291391680362 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-1716295386405014363 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-9136899640657293877 received exception java.io.IOException: Could not read from stream
+
+Occurrences: 1
+writeBlock blk_-3068938607837722121 received exception java.io.IOException: Could not read from stream
+
+EXCEPTION COUNTS PER BLOCK
+======================================================================
+1 exception(s): 3,231 blocks
+2 exception(s): 12 blocks
+3 exception(s): 14 blocks
+
+SAMPLE BLOCK EVENT COUNTS
+======================================================================
+blk_-3102267849859399193: receiving=2, writeBlock exceptions=2, responder termination=1, responder exceptions=1
+blk_7648436334209344608: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-5447417104355795463: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-3048100091565287612: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_8591542202077771197: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-8188730556182299562: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-4584260656075541553: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-4000271277927010782: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-8599731671847920909: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_4971154345890344: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_1324709291391680362: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-9136899640657293877: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-1716295386405014363: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_-3068938607837722121: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0
+blk_7819129300327159896: receiving=2, writeBlock exceptions=1, responder termination=0, responder exceptions=0

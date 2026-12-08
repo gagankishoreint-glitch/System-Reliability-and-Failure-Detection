@@ -1,0 +1,32 @@
+ALLOCATION-ONLY BLOCK INVESTIGATION
+Blocks: 6,207
+
+WORKLOAD DISTRIBUTION
+root: 6,207
+
+DATE DISTRIBUTION
+081109: 1,038
+081110: 2,779
+081111: 2,390
+
+SAMPLE RECORDS
+Line 752: 081109 203533 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000249_0/part-00249. blk_-3102267849859399193
+Line 18447: 081109 203810 26 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000028_0/part-00028. blk_-5087939924532795057
+Line 19509: 081109 203816 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000259_0/part-00259. blk_188682839063125077
+Line 22879: 081109 203844 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000363_0/part-00363. blk_1483694219884556894
+Line 28069: 081109 203928 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000327_0/part-00327. blk_7648436334209344608
+Line 29997: 081109 203941 34 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000124_0/part-00124. blk_5482154336643183343
+Line 30219: 081109 203943 30 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000341_0/part-00341. blk_-5447417104355795463
+Line 30339: 081109 203944 30 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000083_0/part-00083. blk_8201117867106038775
+Line 31150: 081109 203950 30 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000336_0/part-00336. blk_7689982531196174133
+Line 31904: 081109 203958 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000143_0/part-00143. blk_-3048100091565287612
+Line 32774: 081109 204005 26 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000311_0/part-00311. blk_2299327360406878240
+Line 33366: 081109 204009 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000072_0/part-00072. blk_8591542202077771197
+Line 35694: 081109 204027 32 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000211_0/part-00211. blk_-8188730556182299562
+Line 36061: 081109 204031 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000346_0/part-00346. blk_1907193123990348590
+Line 36352: 081109 204033 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000257_0/part-00257. blk_-4584260656075541553
+Line 38485: 081109 204049 32 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000210_0/part-00210. blk_-4000271277927010782
+Line 40132: 081109 204103 26 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000259_0/part-00259. blk_6497123060009861497
+Line 41287: 081109 204112 31 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000348_0/part-00348. blk_-6368080607687883191
+Line 41309: 081109 204112 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000272_0/part-00272. blk_-8599731671847920909
+Line 42614: 081109 204123 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_000388_0/part-00388. blk_9059213897892511730

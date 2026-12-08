@@ -1,0 +1,237 @@
+BLOCK LIFECYCLE FEATURE INVESTIGATION
+===========================================================================
+Total blocks: 575,061
+
+===========================================================================
+FEATURE: registration_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 13.0
+Mean: 2.9905
+Median: 3.0000
+Standard deviation: 0.4086
+Variance: 0.1670
+25th percentile: 3.0000
+75th percentile: 3.0000
+95th percentile: 3.0000
+99th percentile: 4.0000
+
+Most frequent values:
+  3: 562,384
+  0: 6,207
+  4: 3,106
+  5: 2,083
+  7: 825
+  9: 352
+  6: 61
+  10: 16
+  11: 11
+  8: 9
+  13: 4
+  12: 3
+
+===========================================================================
+FEATURE: replication_request_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 5.0
+Mean: 0.0122
+Median: 0.0000
+Standard deviation: 0.1405
+Variance: 0.0197
+25th percentile: 0.0000
+75th percentile: 0.0000
+95th percentile: 0.0000
+99th percentile: 0.0000
+
+Most frequent values:
+  0: 569,790
+  1: 3,975
+  2: 901
+  3: 365
+  4: 20
+  5: 10
+
+===========================================================================
+FEATURE: redundant_request_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 2.0
+Mean: 0.0017
+Median: 0.0000
+Standard deviation: 0.0412
+Variance: 0.0017
+25th percentile: 0.0000
+75th percentile: 0.0000
+95th percentile: 0.0000
+99th percentile: 0.0000
+
+Most frequent values:
+  0: 574,087
+  1: 973
+  2: 1
+
+===========================================================================
+FEATURE: unowned_request_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 4.0
+Mean: 0.0022
+Median: 0.0000
+Standard deviation: 0.0489
+Variance: 0.0024
+25th percentile: 0.0000
+75th percentile: 0.0000
+95th percentile: 0.0000
+99th percentile: 0.0000
+
+Most frequent values:
+  0: 573,802
+  1: 1,244
+  3: 12
+  2: 2
+  4: 1
+
+===========================================================================
+FEATURE: invalidation_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 10.0
+Mean: 2.4279
+Median: 3.0000
+Standard deviation: 1.1826
+Variance: 1.3987
+25th percentile: 3.0000
+75th percentile: 3.0000
+95th percentile: 3.0000
+99th percentile: 3.0000
+
+Most frequent values:
+  3: 464,029
+  0: 110,046
+  4: 954
+  10: 22
+  5: 6
+  9: 2
+  1: 1
+  2: 1
+
+===========================================================================
+FEATURE: needed_replication_removal_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 1.0
+Mean: 0.0000
+Median: 0.0000
+Standard deviation: 0.0026
+Variance: 0.0000
+25th percentile: 0.0000
+75th percentile: 0.0000
+95th percentile: 0.0000
+99th percentile: 0.0000
+
+Most frequent values:
+  0: 575,057
+  1: 4
+
+===========================================================================
+FEATURE: lifecycle_duration_seconds
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 0.0
+Maximum: 53611.0
+Mean: 16499.9933
+Median: 6830.0000
+Standard deviation: 17850.0629
+Variance: 318624744.4592
+25th percentile: 831.0000
+75th percentile: 33279.0000
+95th percentile: 50650.0000
+99th percentile: 53012.0000
+
+Most frequent values:
+  0: 6,311
+  40: 3,258
+  37: 3,254
+  38: 3,240
+  34: 3,209
+  39: 3,204
+  36: 3,172
+  35: 3,140
+  42: 3,126
+  41: 3,097
+  43: 3,010
+  33: 2,944
+  44: 2,920
+  32: 2,885
+  45: 2,847
+
+===========================================================================
+FEATURE: valid_timestamp_count
+---------------------------------------------------------------------------
+Valid values: 575,061
+Missing values: 0
+Minimum: 1.0
+Maximum: 29.0
+Mean: 6.4345
+Median: 7.0000
+Standard deviation: 1.3440
+Variance: 1.8064
+25th percentile: 7.0000
+75th percentile: 7.0000
+95th percentile: 7.0000
+99th percentile: 8.0000
+
+Most frequent values:
+  7: 460,581
+  4: 101,979
+  1: 6,207
+  9: 2,318
+  13: 1,176
+  10: 1,153
+  8: 828
+  11: 380
+  6: 184
+  5: 144
+  12: 62
+  25: 14
+  14: 11
+  17: 4
+  15: 4
+
+===========================================================================
+ZERO-DURATION BLOCK INVESTIGATION
+===========================================================================
+Zero-duration blocks: 6,311
+With multiple registrations: 104
+With replication requests: 0
+With invalidations: 0
+
+===========================================================================
+REGISTRATION COUNT DISTRIBUTION
+===========================================================================
+0 registrations: 6,207 blocks
+3 registrations: 562,384 blocks
+4 registrations: 3,106 blocks
+5 registrations: 2,083 blocks
+6 registrations: 61 blocks
+7 registrations: 825 blocks
+8 registrations: 9 blocks
+9 registrations: 352 blocks
+10 registrations: 16 blocks
+11 registrations: 11 blocks
+12 registrations: 3 blocks
+13 registrations: 4 blocks

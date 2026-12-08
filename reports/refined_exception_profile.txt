@@ -1,0 +1,9 @@
+REFINED EXCEPTION CLASSIFICATION
+
+IOException: Could not read from stream: 3225 records, 3225 blocks
+IOException: Other reason: 26 records, 26 blocks
+java.net.SocketTimeoutException: 23 records, 23 blocks
+java.io.EOFException: 22 records, 16 blocks
+java.net.NoRouteToHostException: 1 records, 1 blocks
+
+Blocks with multiple exception categories: 26
