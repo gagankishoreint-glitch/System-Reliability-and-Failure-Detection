@@ -31,6 +31,8 @@ venv/
 # Editor
 .vscode/
 .idea/
+<<<<<<< HEAD
+=======
 
 
 # macOS metadata
@@ -51,3 +53,15 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+>>>>>>> origin/main
+
+# Generated experiment results
+reports/*.csv
+reports/*.json
+
+# Local generated inspection reports
+reports/event_discovery_samples.txt
+reports/event_template_inventory.txt
+reports/hdfs_samples.txt
+reports/raw_inspection.txt
+reports/unrecognized_examples.txt
