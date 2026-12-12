@@ -1,0 +1,17 @@
+TEMPORAL FEATURE BUILD REPORT
+=======================================================
+Input records: 11,175,629
+Output blocks: 575,061
+Output events reconciled: 11,175,629
+Invalid timestamps: 0
+Missing block IDs: 0
+Line-order violations: 0
+Timestamp-order violations: 0
+Invalid durations: 0
+Total consecutive event pairs: 10,600,568
+Zero-second gaps: 6,656,192
+Positive-second gaps: 3,944,376
+Gap reconciliation: 10,600,568 / 10,600,568
+Distinct timestamps cached: 132,373
+
+Output: /Users/gankai/Desktop/Career/projects/System-Reliability failure and failure prediction/data/processed/hdfs_temporal_features.csv

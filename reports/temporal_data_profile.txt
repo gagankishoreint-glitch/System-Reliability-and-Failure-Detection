@@ -1,0 +1,48 @@
+TEMPORAL DATA PROFILE
+=======================================================
+Total records: 11,175,629
+Distinct blocks: 575,061
+Missing block IDs: 0
+Invalid timestamps: 0
+Line-order violations: 0
+Timestamp-order violations: 0
+First timestamp: 2008-11-09 20:35:18
+Last timestamp: 2008-11-11 11:16:28
+
+TOP COMPONENTS
+   3,700,245  dfs.FSNamesystem
+   3,413,350  dfs.DataNode$PacketResponder
+   2,518,678  dfs.DataNode$DataXceiver
+   1,407,597  dfs.FSDataset
+     120,046  dfs.DataBlockScanner
+       7,002  dfs.DataNode
+       6,946  dfs.DataNode$DataTransfer
+       1,718  dfs.DataNode$BlockReceiver
+          47  dfs.PendingReplicationBlocks$PendingReplicationMonitor
+
+TOP EVENT TYPES
+   1,723,232  receiving_block
+   1,719,741  block_map_updated
+   1,706,679  packetresponder_terminating
+   1,706,514  block_received
+   1,402,047  block_file_deletion
+   1,396,174  delete
+     575,061  allocateBlock
+     428,726  block_served
+     356,207  block_serving_exception
+     120,036  block_verification_succeeded
+       7,097  block_transfer_received
+       7,002  transfer_thread_started
+       7,002  replication_request
+       6,937  block_transmitted
+       5,584  unclassified
+       3,416  writeblock_exception
+       1,464  empty_packet_received
+       1,288  unowned_block_registration_request
+         975  redundant_registration_request
+         155  block_receiver_exception
+          87  packet_responder_interrupted
+          70  packetresponder_exception
+          65  block_file_offset_changed
+          47  replication_timeout
+          10  existing_block_detected

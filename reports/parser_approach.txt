@@ -15,3 +15,5 @@ JSON	{"level":"ERROR","service":"storage","message":"..."}
 Unstructured	Connection unexpectedly terminated
 
 since this parsing is not very feasbilbe and can cause data being redundant we can proceed in two approaches but i will go with rule based approach for now(other being "automate log template" where we will use Drain3)
+
+lets make a HDFS adapter to read and write files

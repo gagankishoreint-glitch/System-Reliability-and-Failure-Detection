@@ -186,3 +186,8 @@ exception_text = "\n".join(
 
 print("\n".join(report_lines))
 print("\nReports saved.")
+
+
+#reading the 11 mill lines in my device took me about 1-2 mintues.
+#ids = blockedpattern.findall(message)
+#block_counts[len(ids)] += 1
