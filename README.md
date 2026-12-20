@@ -16,7 +16,7 @@ A reproducible study of probabilistic anomaly classification on HDFS block-level
 
 ## Submission artifact layout
 
-The companion files are organized as follows:
+The intended repository locations for the companion files are:
 
 - Full written report (8 pages): `docs/papers/HDFS-Reliability-PAI-Full-Report.pdf`
 - Two-page paper summary: `docs/papers/HDFS-Reliability-PAI-Two-Page-Summary.pdf`
@@ -332,7 +332,8 @@ The selected threshold increased recall and F1 without increasing the observed f
 | Precision | **96.02%** |
 | Recall | **71.65%** |
 | F1 | **0.8207** |
-| Average precision (tie-corrected) | **0.74135** |\n| Average precision (grouped-step) | **0.72368** |
+| Average precision (tie-corrected) | **0.74135** |
+| Average precision (grouped-step) | **0.72368** |
 | Brier score | **0.00939181** |
 | Log loss | **0.05006569** |
 
@@ -346,6 +347,21 @@ Confusion matrix
 | Normal       | 75                | 83,659           |
 
 The model has high precision and lower recall. Of the 2,526 anomalous blocks, 716 were missed at the selected threshold.
+
+### Precision depends on the deployment base rate
+
+Holding the observed true-positive rate (0.7165) and false-positive rate (0.000896) fixed, Bayes' rule gives these illustrative precision estimates as anomaly prevalence changes:
+
+| Anomaly rate | Estimated precision among flagged blocks |
+| ---: | ---: |
+| 2.93% (evaluation dataset) | 96.0% |
+| 1.00% | 89.0% |
+| 0.30% | 70.7% |
+| 0.10% | 44.5% |
+| 0.03% | 19.4% |
+
+These are conditional calculations, not measured deployment results. They assume the model's true-positive and false-positive rates transfer unchanged to a new population, which has not been tested. Precision should be recalculated using the target environment's actual anomaly prevalence.
+
 
 Both Average Precision calculations are reported because many blocks share identical prediction scores: the tie-corrected value is 0.74135 and the grouped-step value is 0.72368. The tie-corrected calculation accounts for expected ranking contribution within tied-score groups rather than depending on arbitrary row ordering. Keep the two values labelled; do not substitute one for the other.
 
