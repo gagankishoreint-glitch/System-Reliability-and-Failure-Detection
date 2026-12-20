@@ -1,19 +1,28 @@
 # HDFS Reliability and Failure Analysis
 
-A reproducible HDFS log analysis and probabilistic anomaly-classification project. The work parses raw HDFS logs, reconstructs block-level event counts, fits logistic regression, evaluates held-out blocks, and validates API inference against offline predictions.
+A reproducible study of probabilistic anomaly classification on HDFS block-level log traces. The project reconstructs event-count features from raw logs, trains a logistic-regression baseline, evaluates held-out blocks, and investigates the limits of the chosen representation.
 
-**Research code and model:** this repository.  
-**Interactive Stanford Probability for AI project:** [HDFS Reliability Lab](https://github.com/gagankishoreint-glitch/HDFS-Reliability-Lab).
+**Author:** Gagan Kishore Bonthanagari, VIT Vellore  
+**Course context:** Independent project completed alongside Stanford's Probability for AI course  
+**Research code and model:** this repository  
+**Interactive explainer:** [HDFS Reliability Lab](https://hdfs-reliability-lab.vercel.app/)
 
-**Representation-audit finding:** 713 of the 716 false negatives in the evaluation split share an exact 26-feature count vector with at least one Normal-labelled block. A separate raw-log join found that the unclassified `BlockInfo not found in volumeMap` warning occurs in 5,126 of 16,838 anomaly-labelled blocks (30.4%) but is excluded from the model inputs. These are findings about this dataset and its label scheme, not causal or cross-cluster claims.
+## Main findings
 
-I inspected your GitHub research repository and Stanford website repository. The pasted analysis was useful, but the actual repository documents add several important qualifications and a much fuller experiment history.
+- On 86,260 held-out blocks, the model achieved **96.02% precision**, **71.65% recall**, and **F1 = 0.8207** at a threshold selected on the separate calibration partition.
+- Of 716 anomalous evaluation blocks missed by the model, **713 (99.58%)** belonged to exact 26-feature count vectors also observed among Normal-labelled blocks. Within those mixed-vector anomalous blocks, the miss rate was **88.35%**.
+- A raw-log audit found the `BlockInfo not found in volumeMap` warning on 5,345 distinct blocks. Of these, 5,126 carried the dataset's Anomaly label: **30.44% of all anomaly-labelled blocks**. The warning is currently counted as unclassified and excluded from the model's 26 inputs.
+- These findings concern the LogHub HDFS_v1 labels and this feature representation. The model classifies observed traces; it does not forecast future failures or independently verify physical system failures.
 
-**The main research conclusion is supported:** your model performs well at identifying HDFS block traces carrying the dataset's anomaly label, but its missed anomalies, label provenance, and limited split design prevent stronger claims about real-world failure prediction.
+## Submission artifact layout
 
-Research repository: [System-Reliability-and-Failure-Detection](https://github.com/gagankishoreint-glitch/System-Reliability-and-Failure-Detection?utm_source=chatgpt.com)
+The companion files are organized as follows:
 
-Stanford website: [HDFS-Reliability-Lab](https://github.com/gagankishoreint-glitch/HDFS-Reliability-Lab?utm_source=chatgpt.com)
+- Full written report (8 pages): `docs/papers/HDFS-Reliability-PAI-Full-Report.pdf`
+- Two-page paper summary: `docs/papers/HDFS-Reliability-PAI-Two-Page-Summary.pdf`
+- Recorded research presentation: `media/HDFS-Reliability-Research-Presentation.mp4`
+
+The report contains the complete methodology, probability discussion, evaluation, representation audit, limitations, and follow-up plan. The two-page version condenses the same project. The presentation focuses on the motivation, why probability matters, the headline results, and the main audit finding.
 
 ## 1. Research question and scope
 
@@ -374,12 +383,12 @@ A raw-log audit searched for this specific message:
 
 It found 5,545 matching log lines associated with 5,345 distinct block IDs. Joining those IDs to the processed dataset and split manifest gave:
 
-| Partition | Blocks containing warning | Anomaly-labelled blocks among them | All anomalies in partition | Warning among anomalies |
+| Partition | Blocks containing warning | Anomaly-labelled among those blocks | P(Anomaly label | warning) | P(warning | anomaly label) |
 | --- | ---: | ---: | ---: | ---: |
-| Training | 3,691 | 3,541 | 11,786 | 30.04% |
-| Calibration | 814 | 778 | 2,526 | 30.80% |
-| Evaluation | 840 | 807 | 2,526 | 31.95% |
-| **All partitions** | **5,345** | **5,126** | **16,838** | **30.44%** |
+| Training | 3,691 | 3,541 | 95.94% | 30.04% |
+| Calibration | 814 | 778 | 95.58% | 30.80% |
+| Evaluation | 840 | 807 | 96.07% | 31.95% |
+| **All partitions** | **5,345** | **5,126** | **95.90%** | **30.44%** |
 
 All 5,345 blocks associated with this warning had `event_unclassified > 0`. The parser's `dfs.FSDataset` rule recognises messages containing `deleting block`; this warning says `trying to delete block`, so it falls through to `unclassified`. The training code explicitly excludes `event_unclassified` from the model feature set. The message is therefore not represented as a dedicated input feature, despite its strong association with the dataset's anomaly label.
 
@@ -475,9 +484,14 @@ The next research question is no longer simply whether the 26-count representati
 
 ### Bootstrap confidence intervals
 
-The current repository reports point estimates. I did not find confidence intervals in the documented results.
+The written report includes two 95% bootstrap intervals for F1, based on 500 resamples:
 
-A block-level bootstrap could estimate uncertainty intervals for precision, recall, F1, Brier, log loss and AP. But because blocks sharing an event signature may not be independent, a signature-clustered bootstrap or other dependence-aware analysis should also be considered. These intervals would be conditional on this dataset and its split, not evidence of cross-cluster generalization.
+| Resampling unit | 95% F1 interval |
+| --- | ---: |
+| Individual evaluation blocks | [0.810, 0.832] |
+| Whole event-signature clusters | [0.520, 0.978] |
+
+The block-level interval is narrow because it treats the 86,260 blocks as independent draws. The signature-clustered interval is much wider because only 92 distinct event-presence signatures occur in the dataset. Neither interval is a formal generalization bound; the contrast shows that uncertainty is sensitive to which event patterns are represented in a sample.
 
 ### Reliability diagram
 
