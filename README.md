@@ -5,6 +5,8 @@ A reproducible HDFS log analysis and probabilistic anomaly-classification projec
 **Research code and model:** this repository.  
 **Interactive Stanford Probability for AI project:** [HDFS Reliability Lab](https://github.com/gagankishoreint-glitch/HDFS-Reliability-Lab).
 
+**Representation-audit finding:** 713 of the 716 false negatives in the evaluation split share an exact 26-feature count vector with at least one Normal-labelled block. A separate raw-log join found that the unclassified `BlockInfo not found in volumeMap` warning occurs in 5,126 of 16,838 anomaly-labelled blocks (30.4%) but is excluded from the model inputs. These are findings about this dataset and its label scheme, not causal or cross-cluster claims.
+
 I inspected your GitHub research repository and Stanford website repository. The pasted analysis was useful, but the actual repository documents add several important qualifications and a much fuller experiment history.
 
 **The main research conclusion is supported:** your model performs well at identifying HDFS block traces carrying the dataset's anomaly label, but its missed anomalies, label provenance, and limited split design prevent stronger claims about real-world failure prediction.
@@ -321,7 +323,7 @@ The selected threshold increased recall and F1 without increasing the observed f
 | Precision | **96.02%** |
 | Recall | **71.65%** |
 | F1 | **0.8207** |
-| Average precision | **0.7414** |
+| Average precision (tie-corrected) | **0.74135** |\n| Average precision (grouped-step) | **0.72368** |
 | Brier score | **0.00939181** |
 | Log loss | **0.05006569** |
 
@@ -336,13 +338,54 @@ Confusion matrix
 
 The model has high precision and lower recall. Of the 2,526 anomalous blocks, 716 were missed at the selected threshold.
 
-The repository also records a tie-corrected Average Precision calculation. It groups equal prediction scores and computes expected contribution within ties rather than relying on arbitrary row ordering. This implementation detail matters for reproducibility.
+Both Average Precision calculations are reported because many blocks share identical prediction scores: the tie-corrected value is 0.74135 and the grouped-step value is 0.72368. The tie-corrected calculation accounts for expected ranking contribution within tied-score groups rather than depending on arbitrary row ordering. Keep the two values labelled; do not substitute one for the other.
 
 ### Interpreting the earlier pasted baseline comparisons
 
 The earlier analysis calculated an always-prevalence baseline of approximately 0.132 log loss and compared it to 0.05007. That arithmetic is plausible for a constant predictor using the dataset prevalence, but the repository's experiment documentation does not report that comparison as a formal benchmark. Treat it as an additional calculation, not a recorded experiment.
 
-Likewise, the claim that the model has reached a ceiling because about a quarter of anomalies are invisible to count features is not established by the current metrics. Recall at one threshold does not tell us how many anomalies are impossible to rank above normal examples. That requires a score-distribution or feature-signature analysis.
+The follow-up exact-count-vector audit now provides direct evidence of representation collisions: 713 of 716 evaluation false negatives fall into vectors also observed among Normal blocks. This supports the conclusion that the 26-count representation hides some label distinctions. The F1 = 0.8446 in-sample lookup is an optimistic diagnostic, not a formal out-of-sample ceiling; the train-only lookup (F1 = 0.8302) is the fairer held-out comparison.
+
+### Representation audit: count-vector collisions explain most evaluation misses
+
+A follow-up audit grouped all 575,061 blocks by their exact 26-dimensional event-count vector. It found 478 distinct count vectors, including 69 mixed-label vectors (vectors observed with both Normal and Anomaly labels) and 156 singleton vectors. Across the full dataset, 5,149 of 16,838 anomaly-labelled blocks (30.6%) shared an exact count vector with at least one Normal-labelled block.
+
+This is a limitation of the input representation, not simply of logistic regression: a deterministic model that receives only the 26 counts must assign the same score to two blocks with identical count vectors, even when their labels differ.
+
+On the held-out evaluation partition, 807 of 2,526 anomalous blocks belonged to mixed-label count vectors. The model missed 713 of those 807 (88.35%). Only 3 of the remaining 1,719 anomalous blocks with pure-Anomaly count vectors were missed. Therefore, 713 of all 716 false negatives (99.58%) came from mixed-label count vectors.
+
+The denominators matter: **88.35%** is the miss rate within the 807 anomalous blocks whose count vectors also occur among Normal blocks; **99.58%** is the share of all 716 false negatives that fall into those mixed-vector groups.
+
+A lookup-table diagnostic provides a useful comparison:
+
+| Predictor | Precision | Recall | F1 | Average precision | Evaluation vectors unseen |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Exact count-vector lookup, train-only | 0.9983 | 0.7106 | 0.8302 | 0.7360 | 0.03% |
+| Presence-signature lookup, train-only | 0.9896 | 0.7162 | 0.8310 | 0.7300 | 0.00% |
+| Logistic regression | 0.9602 | 0.7165 | 0.8207 | 0.7414 | — |
+
+An in-sample lookup diagnostic reached F1 = 0.8446 for exact count vectors (precision 0.9970, recall 0.7326). The corresponding presence-signature diagnostic reached F1 = 0.8408. These are optimistic, in-sample references—not held-out performance or formal universal upper bounds. The train-only lookup is the more meaningful comparison for generalization to held-out blocks. Its F1 is slightly above logistic regression, while its Average Precision is lower.
+
+### An excluded warning is associated with approximately 30% of anomaly labels
+
+A raw-log audit searched for this specific message:
+
+`WARN dfs.FSDataset: Unexpected error trying to delete block <BLK>. BlockInfo not found in volumeMap.`
+
+It found 5,545 matching log lines associated with 5,345 distinct block IDs. Joining those IDs to the processed dataset and split manifest gave:
+
+| Partition | Blocks containing warning | Anomaly-labelled blocks among them | All anomalies in partition | Warning among anomalies |
+| --- | ---: | ---: | ---: | ---: |
+| Training | 3,691 | 3,541 | 11,786 | 30.04% |
+| Calibration | 814 | 778 | 2,526 | 30.80% |
+| Evaluation | 840 | 807 | 2,526 | 31.95% |
+| **All partitions** | **5,345** | **5,126** | **16,838** | **30.44%** |
+
+All 5,345 blocks associated with this warning had `event_unclassified > 0`. The parser's `dfs.FSDataset` rule recognises messages containing `deleting block`; this warning says `trying to delete block`, so it falls through to `unclassified`. The training code explicitly excludes `event_unclassified` from the model feature set. The message is therefore not represented as a dedicated input feature, despite its strong association with the dataset's anomaly label.
+
+This is an association, not evidence that the warning caused a physical failure. Because the target labels are dataset-assigned, the association may also reflect the label-generation procedure. A future experiment should test a dedicated warning indicator under a clearly defined validation protocol and, ideally, against independently verified labels.
+
+**Reproducibility note:** the count-vector and warning audits were run from local analysis scripts and generated files that were untracked in the working tree at the time of the recorded run. The source parser and feature-exclusion rules are in the repository, but the audit scripts and their generated tables still need to be committed before an external reader can reproduce every audit number from the repository alone.
 
 ## 8. Inference artifact and API
 
@@ -422,21 +465,13 @@ These are the qualifications most worth preserving in the paper and website.
 | No causal analysis                     | Learned weights and correlations do not establish why an anomaly occurred.                           |
 | Research API                           | No production-grade concurrency control, background job management, or distributed processing.       |
 
-The most important scientific question left open is:
+### What the representation audit establishes
 
-**Why are 716 anomalous blocks missed?**
+The evaluation false negatives are not distributed evenly across feature-vector groups. Of 807 anomalous evaluation blocks whose exact 26-count vector also occurs among Normal blocks, 713 were missed. In contrast, only 3 of 1,719 anomalous blocks in pure-Anomaly count-vector groups were missed. This makes mixed-label count-vector collisions the dominant observed pattern behind the current false negatives.
 
-The existing results cannot establish that their anomalies are invisible to the 26 features. There are several possibilities: overlapping event-count vectors, weakly informative patterns, feature interactions the linear model cannot represent, and ranking errors.
+A separate join found the `BlockInfo not found in volumeMap` warning on 5,345 blocks, including 5,126 anomaly-labelled blocks (30.44% of all anomalies). The parser classifies this message as unclassified, and the model excludes `event_unclassified`. This is a concrete feature-coverage gap, but its high association with the target must be interpreted cautiously because the labels are dataset-assigned.
 
-A useful next investigation is signature purity and score analysis:
-
-1. Group blocks by their binary event-presence signature.
-2. For each signature, calculate the number of normal and anomalous labels.
-3. Measure how many signatures contain both labels.
-4. Determine how many anomalous evaluation blocks share signatures with normal blocks.
-5. Inspect predicted probability distributions for true positives and false negatives.
-
-A signature-level oracle would be a useful diagnostic, but it is not a guaranteed model ceiling unless the label distribution within signatures and the evaluation protocol are handled carefully.
+The next research question is no longer simply whether the 26-count representation has collisions; the audit shows that it does. The remaining questions are whether adding a dedicated warning indicator improves held-out performance without exploiting label-construction artifacts, whether the same relationship persists under independent labels, and whether the findings transfer to another HDFS cluster.
 
 ### Bootstrap confidence intervals
 
@@ -446,9 +481,9 @@ A block-level bootstrap could estimate uncertainty intervals for precision, reca
 
 ### Reliability diagram
 
-The experiments record equal-frequency ECE for raw and Platt-calibrated predictions, but the current website does not show a verified reliability diagram.
+The website now shows a ten-bin tie-preserving reliability diagram and the corresponding bin table. Its ECE is 0.0012578 (0.1258%, approximately 0.13%). A separate local analysis reported equal-frequency ECE of 0.00820 (0.82%). These values use different binning methods and are not expected to match; label the method whenever quoting either value.
 
-To make one, use saved evaluation predictions and labels, group probabilities into bins, and plot mean predicted probability against observed anomaly-label frequency. Include bin counts. Do not create a chart from invented or reconstructed approximate values.
+Bin 6 is a useful local diagnostic: 379 observations, mean predicted probability 64.05%, observed anomaly rate 75.46%, and 95% Wilson interval 70.89%–79.52%. The predicted mean lies below that interval. The aggregate ECE therefore should not be described as evidence that the model is calibrated in every score region.
 
 ## 10. Repository and website review
 
